@@ -1,0 +1,1 @@
+Task Validator is a tool that facilitates the process of coordinating tasks via email based on a list of confirmations. It streamlines the task confirmation process and ensures efficient communication among team members.
